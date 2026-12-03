@@ -125,7 +125,7 @@
         "en": "Real-time filters for Reels and Stories",
         "uk": "Фільтри в реальному часі для Reels і Stories"
       },
-      "priority": 9,
+      "priority": 5,
       "active": true,
       "hideIn": []
     },
