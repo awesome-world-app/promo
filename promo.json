@@ -152,8 +152,8 @@
       "localIcon": "promo_linneria",
       "title": { "en": "Draw in Air", "uk": "Draw in Air" },
       "subtitle": {
-        "en": "Spatial 3D drawing",
-        "uk": "Просторове 3D-малювання"
+        "en": "AR Doodle: Neon Drawing Camera",
+        "uk": "AR Doodle: Neon Drawing Camera"
       },
       "priority": 7,
       "active": true,
