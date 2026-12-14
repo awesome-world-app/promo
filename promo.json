@@ -150,10 +150,10 @@
       "appStoreID": "6670579822",
       "icon": "https://awesome-world-app.github.io/promo/icons/linneria.png",
       "localIcon": "promo_linneria",
-      "title": { "en": "Draw in Air", "uk": "Draw in Air" },
+      "title": { "en": "AR Doodle: Neon Drawing Camera", "uk": "AR Doodle: Neon Drawing Camera" },
       "subtitle": {
-        "en": "AR Doodle: Neon Drawing Camera",
-        "uk": "AR Doodle: Neon Drawing Camera"
+        "en": "Draw 3D Lines in Air",
+        "uk": "Draw 3D Lines in Air"
       },
       "priority": 7,
       "active": true,
