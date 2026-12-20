@@ -20,6 +20,21 @@
     },
 
 
+  {
+      "id": "mandalarium",
+      "bundleID": "com.awesome-world.mandalarium",
+      "appStoreID": "6743836258",
+      "icon": "https://awesome-world-app.github.io/promo/icons/manda.png",
+      "localIcon": "promo_manda",
+      "title": { "en": "Spatial Lab", "uk": "Spatial Lab" },
+      "subtitle": {
+        "en": "Create 3D Scenes & Videos",
+        "uk": "Create 3D Scenes & Videos"
+      },
+      "priority": 4,
+      "active": true,
+      "hideIn": []
+    },
 
     {
       "id": "facemosaic",
